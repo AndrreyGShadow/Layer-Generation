@@ -1,0 +1,5 @@
+{
+  "name": "AI PSD Layer Generator",
+  "description": "Upload an image (JPG, PNG, GIF, WEBP) and this tool will use AI to automatically separate it into distinct layers, handling transparency, sprite sheets, and object segmentation.",
+  "requestFramePermissions": []
+}
